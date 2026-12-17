@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tra Cứu & Đánh Giá Game Steam</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+</head>
+
+<body>
+    <!-- Menu -->
+    <ul class="nav">
+        <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="./"><img src="logo.png" alt=""
+                    style="height: 80px; ">Game Lookup & Reviews</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="/about.html">About us</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="/contact.html">Contact us</a>
+        </li>
+    </ul>
+
+
+    <!-- Slider -->
+
+    <div id="carouselExampleDark" class="carousel carousel-overlay slide" data-bs-theme="dark">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="anh1.avif" class="d-block w-100 rounded-5 object-fit-cover"
+                    style="aspect-ratio:16/9;max-height:70vh" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="anh2.avif" class="d-block w-100 rounded-5 object-fit-cover"
+                    style="aspect-ratio:16/9;max-height:70vh" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="anh3.avif" class="d-block w-100 rounded-5" class="d-block w-100 rounded-5 object-fit-cover"
+                    style="aspect-ratio:16/9;max-height:70vh" alt="...">
+            </div>
+        </div>
+        <div class="carousel-overlay-controls">
+            <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button"
+                data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+                <span class="carousel-icon-prev" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button"
+                data-bs-target="#carouselExampleDark" data-bs-slide="next">
+                <span class="carousel-icon-next" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+    <!-- danh sach -->
+    <div class="container py-5 my-5">
+        <h1>Best seller</h1>
+        <div class="row align-items-start" id="gameList">
+        </div>
+    </div>
+
+    <footer class="text-center py-3 bg-info text-white">
+        &copy; 2026 Đỗ Hoàng Nam. All rights reserved.
+    </footer>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+    <script src="/keyapi.js"></script>
+</body>
+
+</html>
